@@ -1,0 +1,223 @@
+/* CSS 변수 (다크 모드 및 공통 스타일에 활용) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #111111;
+    --card-bg: #f9f9f9;
+}
+
+main {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+    overflow: auto;
+  }
+
+header {background-color: rgb(241, 244, 248);
+    gap: 20px;
+    text-align: center;
+    padding:40px 20px;
+    margin: 0 auto;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+}
+.nav a {
+    display: inline-block;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 20px auto;
+    font-family: sans-serif;
+    border-radius: 18px;
+}
+
+/* 레이아웃 디자인 */
+.intro {
+    display: flex;
+    /* [미션 1] 화면 전체 높이를 차지하게 만드세요 (vh 단위 활용) */
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--card-bg);
+}
+
+.project-card {
+    /* [미션 2] 카드의 배경색을 변수로 지정하고 둥근 테두리(border-radius)를 설정하세요 */
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    margin: 20px auto;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    /* [미션 3] 마우스를 올렸을 때 카드가 살짝 위로 올라가는 효과를 주어보세요 (transform 활용) */
+    transform: translateY(-10px);
+}
+
+/* 다크 모드: 선택 과제 */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #121212;
+        --text-color: #f1f1f1;
+        --card-bg: #1e1e1e;
+    }
+}
+
+.profile-image{
+    width: 300px; 
+    Height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+    
+
+}
+
+.title {
+    color: #1d1d1f;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  
+  .section {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e7;
+    border-radius: 18px;
+    margin: 10px auto;
+  }
+
+  /* .nav-link {
+    color: #515154;
+    font-size: 14px;
+    font-weight: 500;
+  }
+   */
+  .nav-link:hover {
+    color: #0071e3;
+
+    * {
+        box-sizing: border-box;
+      }
+
+      /* day6 _ 04. Display 속성 활용하기 */
+ul {
+    display: inline-block;
+    text-align: left;
+  }
+  
+  .contact-section form {
+    width: 80%;
+    margin: 0 auto;
+  }
+  
+  .form-input {
+    padding: 10px;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 10px 18px;
+  }
+  
+  .footer {
+    padding: 24px;
+  }
+  
+  /* day6 _ 05. Flexbox로 요소 배치하기 */
+  .site-header nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+  }
+  
+  #intro article {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+  
+  #info .info-table {
+    width: 100%;
+  }
+  
+  .contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  body{
+    background-color: #7676d1;
+  }
+
+  /* .form-input{
+    max-width: 520px;
+  }
+ 
+  .textarea{
+    width: 100%; box-sizing: border-box;
+  } */
+/* 
+.form-input,
+.textarea {
+    width: 500px;
+    box-sizing: border-box;
+}
+
+.textarea {
+    height: 130px; */
+}
+
+.form-input {
+    width: 520px;
+    box-sizing: border-box;
+ 
+}
+
+
+.about {
+    padding: 30px;
+}
+
+.about h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-container {
+    display: flex;
+    gap: 20px;
+}
+
+.about-card {
+    flex: 1;
+    padding: 25px;
+
+    background-color: white;
+    border: 1px solid lightblue;
+    border-radius: 12px;
+}
+
+.about-card h3 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.about-card h4 {
+    font-size: 20px;
+    color: #2589a8;
+}
+
+.about-card p {
+    line-height: 1.8;
+}
